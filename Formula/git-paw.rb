@@ -1,25 +1,25 @@
 class GitPaw < Formula
   desc "Parallel AI Worktrees — orchestrate multiple AI coding CLI sessions across git worktrees"
   homepage "https://bearicorn.github.io/git-paw"
-  version "0.22.0"
+  version "0.23.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bearicorn/git-paw/releases/download/v0.22.0/git-paw-aarch64-apple-darwin.tar.xz"
-      sha256 "4b3799e6cd5c16862fa136081043d17381b9c91443aaccec9a642598f239a803"
+      url "https://github.com/bearicorn/git-paw/releases/download/v0.23.0/git-paw-aarch64-apple-darwin.tar.xz"
+      sha256 "b61d27e1cfed16ef9db84d0a9530876fe3bb58d2e65fe224ab36a07d9e2c5c80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bearicorn/git-paw/releases/download/v0.22.0/git-paw-x86_64-apple-darwin.tar.xz"
-      sha256 "da459147485a70f448216b49c6f5355fb56b628dda1bfc9bfee0eac749066143"
+      url "https://github.com/bearicorn/git-paw/releases/download/v0.23.0/git-paw-x86_64-apple-darwin.tar.xz"
+      sha256 "2a38f2d87b6194c1444fbcc91de2640315214631659f8208f8def6cc6eaf1207"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bearicorn/git-paw/releases/download/v0.22.0/git-paw-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c227178263dc4b07405eeba42b5ea1e0f1b9f33868b2aed14d55dbf985b3cdc9"
+      url "https://github.com/bearicorn/git-paw/releases/download/v0.23.0/git-paw-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6399e2fae543c83c45cf1f8e07c783f7a5a1bb518903f17e7af347dc17849bf3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bearicorn/git-paw/releases/download/v0.22.0/git-paw-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "3cae09469df3d1d14d77e744b88b234f5a7f9254665c2a6e4dee54391b92c186"
+      url "https://github.com/bearicorn/git-paw/releases/download/v0.23.0/git-paw-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c8ede7a8335928eadaf885f783a7bf156bcfc3bf61c352e832297500950deb44"
     end
   end
   license "MIT"
